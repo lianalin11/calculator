@@ -1,0 +1,42 @@
+.app {
+	text-align: center;
+	background-color: #f0f8ff; /* нежный цвет фона */
+}
+
+.screen {
+	font-size: 40px;
+	border: 1px solid oklab(79.616% 0.09504 -0.02859);
+	background-color: white;
+	color: #000000; /* текст чёрный */
+	padding: 10px;
+	border-radius: 10px; /* чуть скруглим экран */
+}
+.resultScreen {
+	color: hwb(261 21% 48%);
+}
+
+.buttons {
+	display: flex;
+}
+
+.leftGroup {
+	width: 240px;
+}
+
+.rightGroup {
+	display: flex;
+	flex-direction: column;
+	margin-left: 30px;
+}
+
+.button {
+	width: 60px;
+	height: 60px;
+	margin: 10px;
+	font-size: 30px;
+	border-radius: 50%;
+	background-color: #fffacd;
+	border: 1px solid #aaa;
+	cursor: pointer;
+	transition: 0.2s;
+}
